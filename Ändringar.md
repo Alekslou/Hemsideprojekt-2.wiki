@@ -1,0 +1,1 @@
+Ändrat på kontakta oss fliken, istället för att det ska vara en hel sida för kontakta oss så har jag lagt till informationen i footern istället
